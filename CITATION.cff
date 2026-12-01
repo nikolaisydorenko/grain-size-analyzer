@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Grain Size Analyzer: ASTM E112 intercept grain-size measurement tool"
+abstract: >-
+  Grain Size Analyzer is a self-hosted Flask web application for manual
+  mean lineal intercept grain-size measurement according to ASTM E112.
+  The operator clicks grain-boundary intersections on a test grid overlaid
+  on a calibrated micrograph, using either the Abrams three-circle method
+  (diameters in a 1:2:3 ratio) or Heyn straight lines. Triple junctions are
+  counted as 2 and twin boundaries are excluded. Per-condition results report
+  the mean lineal intercept, standard deviation, Student's t 95 % confidence
+  interval and %RA, and the ASTM grain-size number G from the E112 Table 6
+  relation. Measurements are stored in a local DuckDB file and can be
+  exported to CSV, XLSX and annotated overlay images.
+authors:
+  - family-names: Sydorenko
+    given-names: Mykola
+    affiliation: "Toronto Metropolitan University"
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/nikolaisydorenko/grain-size-analyzer"
+url: "https://nikolaisydorenko.github.io/grain-size-analyzer/"
+keywords:
+  - grain size
+  - ASTM E112
+  - metallography
+  - intercept method
+  - Abrams circles
+  - image analysis

@@ -273,6 +273,18 @@ docs/index.html            Live browser demo (served via GitHub Pages)
 
 ---
 
+## How to cite
+
+If you use Grain Size Analyzer in published work, please cite it. The citation
+metadata is in [`CITATION.cff`](CITATION.cff) — GitHub's **"Cite this repository"**
+button (repository sidebar) exports it as APA or BibTeX. Elsevier-style example:
+
+> M. Sydorenko, Grain Size Analyzer: ASTM E112 intercept grain-size measurement tool (v1.0.0), 2026. https://doi.org/10.5281/zenodo.XXXXXXX
+
+The Zenodo DOI (and a DOI badge) will be added here once the release is archived.
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
