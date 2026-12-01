@@ -2,6 +2,8 @@
 
 # Grain Size Analyzer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24730511.svg)](https://doi.org/10.5281/zenodo.24730511)
+
 A self-hosted web tool for **manual grain-size measurement** of metallographic
 micrographs by the intercept method, following **ASTM E112-13**. It works with
 any etched microstructure — steel, aluminium, magnesium, titanium, copper,
@@ -279,9 +281,9 @@ If you use Grain Size Analyzer in published work, please cite it. The citation
 metadata is in [`CITATION.cff`](CITATION.cff) — GitHub's **"Cite this repository"**
 button (repository sidebar) exports it as APA or BibTeX. Elsevier-style example:
 
-> M. Sydorenko, Grain Size Analyzer: ASTM E112 intercept grain-size measurement tool (v1.0.0), 2026. https://doi.org/10.5281/zenodo.XXXXXXX
+> M. Sydorenko, Grain Size Analyzer: ASTM E112 intercept grain-size measurement tool (v1.0.0), 2026. https://doi.org/10.5281/zenodo.24730511
 
-The Zenodo DOI (and a DOI badge) will be added here once the release is archived.
+Version DOI (v1.0.0): [10.5281/zenodo.24730511](https://doi.org/10.5281/zenodo.24730511). To cite all versions, use the concept DOI [10.5281/zenodo.24730510](https://doi.org/10.5281/zenodo.24730510).
 
 ---
 
